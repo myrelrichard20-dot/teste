@@ -9,7 +9,7 @@
         body {
             margin: 0;
             padding: 0;
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -60,11 +60,6 @@
             border-radius: 15px;
             margin-top: 15px;
         }
-
-        input {
-            margin-top: 15px;
-            max-width: 100%;
-        }
     </style>
 </head>
 
@@ -83,17 +78,13 @@
 
         <div id="conteudo">
             <h1>❤️ Para você ❤️</h1>
-            <p>Escolha uma imagem para aparecer aqui:</p>
+            <p>Me desculpa! 🥺</p>
 
-            <input
-                type="file"
-                accept="imagem.png"
-                onchange="mostrarImagem(event)"
+            <img
+                id="imagem"
+                src="imagem.png"
+                alt="Pitbull marrom triste com olhos cor de mel"
             >
-
-            <br>
-
-            <img id="imagem" style="display:none;">
         </div>
 
     </div>
@@ -102,17 +93,6 @@
         function mostrarConteudo() {
             document.getElementById("inicio").style.display = "none";
             document.getElementById("conteudo").style.display = "block";
-        }
-
-        function mostrarImagem(event) {
-            const arquivo = event.target.files[0];
-
-            if (arquivo) {
-                const imagem = document.getElementById("imagem");
-
-                imagem.src = URL.createObjectURL(arquivo);
-                imagem.style.display = "block";
-            }
         }
     </script>
 
