@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -69,26 +70,33 @@
 
         <div id="inicio">
             <h1>Desculpa por ter dormido tarde ❤️</h1>
-            <p>Você me perdoa? </p>
+            <p>Tenho uma coisinha para te mostrar...</p>
 
             <button onclick="mostrarConteudo()">
-               Perdoar
+                Clique aqui
             </button>
         </div>
 
         <div id="conteudo">
-            <h1>❤️ Dixculpa de verdade❤️</h1>
-            <p> Prometo que sempre vou atender quando você ligar independente da hora, Te amo muitão mo 🥺</p>
+            <h1>❤️ Para você ❤️</h1>
+            <p>Me desculpa! 🥺</p>
 
             <img
                 id="imagem"
                 src="imagem.png"
+                alt="Pitbull marrom triste com olhos cor de mel"
             >
         </div>
 
     </div>
 
-   
+    <script>
+        function mostrarConteudo() {
+            document.getElementById("inicio").style.display = "none";
+            document.getElementById("conteudo").style.display = "block";
+        }
+    </script>
 
 </body>
 </html>
+```
