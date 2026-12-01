@@ -69,27 +69,31 @@
 
         <div id="inicio">
             <h1>Desculpa por ter dormido tarde ❤️</h1>
-            <p>Você me perdoa?</p>
+            <p>Você me perdoa? </p>
 
             <button onclick="mostrarConteudo()">
-                Perdoar
+               Perdoar
             </button>
         </div>
 
         <div id="conteudo">
-            <h1>❤️ Me desculpa ❤️</h1>
-            <p> Não foi de propósito, te amo muitão 🥺</p>
+            <h1>❤️ Dixculpa de verdade❤️</h1>
+            <p> Prometo que sempre vou atender quando você ligar independente da hora, Te amo muitão mo 🥺</p>
 
             <img
                 id="imagem"
                 src="imagem.png"
-             
             >
-       
+        </div>
 
     </div>
 
-   
+    <script>
+        function mostrarConteudo() {
+            document.getElementById("inicio").style.display = "none";
+            document.getElementById("conteudo").style.display = "block";
+        }
+    </script>
 
 </body>
 </html>
